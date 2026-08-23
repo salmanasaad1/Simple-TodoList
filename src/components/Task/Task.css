@@ -1,0 +1,57 @@
+.task{
+    background-color: #464751;
+    border-radius: 10px;
+    width: 350px;
+    margin-top: 10px;
+    padding: 5px;
+    border-radius: 10px;
+    display: flex;
+    transition: opacity .3s linear;
+}
+
+.done{
+    opacity: 0.6;
+}
+
+.task .taskname{
+    flex-grow: 1;
+}
+
+.task span{
+    margin-left: 5px;
+    position: relative;
+}
+.task span::before{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    display: block;
+    top: 13px;
+    left: 1px;
+    background-color:#aaa;
+    transition: width .1s linear;
+}
+
+.done span::before {
+    width: 100%;
+}
+.task .trash-btn{
+    background: none;
+    cursor: pointer;
+    border: none;
+}
+.task button .trash-icon{
+    color:#aaa;
+    font-size: 20px;
+}
+
+.task button .trash-icon:hover{
+    color:red;
+}
+
+#edit{
+    width: 90%;
+    height:max-content;
+    border-radius: 2px;
+}

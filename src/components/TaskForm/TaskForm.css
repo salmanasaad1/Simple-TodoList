@@ -1,0 +1,35 @@
+form input[type="text"] {
+    background: none;
+    color: #aaa;
+    border: 1px solid #aaa;
+    outline: none;
+    margin-left: 15px;
+    border-radius: 8px;
+    width: 300px;
+    height: 30px;
+    padding-left: 10px;
+}
+
+form input[type="text"]:hover,
+form input[type="text"]:focus {
+    border-color:  rgb(136, 255, 255);
+}
+
+button {
+    border-radius: 8px;
+    border: 1px solid transparent;
+    font-size: 1em;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.25s;
+    height: 30px;
+    width: 30px;
+    background-color: rgb(136, 255, 255);
+}
+button:hover {
+    border-color:  rgb(114, 212, 212);
+}
+button:focus,
+button:focus-visible {
+    outline: 4px auto -webkit-focus-ring-color;
+}

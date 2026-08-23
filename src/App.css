@@ -1,0 +1,17 @@
+:root{
+  background-color: #333;
+  display: flex;
+  justify-content: center;
+}
+
+body{
+  color: #aaa;
+}
+h2{
+  font-size: 28px;
+  text-align: center;
+}
+
+h3{
+  text-align: center;
+}
